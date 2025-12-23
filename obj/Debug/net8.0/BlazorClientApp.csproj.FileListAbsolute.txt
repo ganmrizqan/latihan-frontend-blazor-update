@@ -1033,6 +1033,7 @@ D:\Paradaya\BlazorClientApp\obj\Debug\net8.0\BlazorClientApp.dll
 D:\Paradaya\BlazorClientApp\obj\Debug\net8.0\refint\BlazorClientApp.dll
 D:\Paradaya\BlazorClientApp\obj\Debug\net8.0\BlazorClientApp.pdb
 D:\Paradaya\BlazorClientApp\obj\Debug\net8.0\ref\BlazorClientApp.dll
-D:\Paradaya\BlazorClientApp\obj\Debug\net8.0\compressed\9il72cx5ms-pu93yf05og.gz
-D:\Paradaya\BlazorClientApp\obj\Debug\net8.0\compressed\nl2bl15u2a-b6zyjy8uo0.gz
-D:\Paradaya\BlazorClientApp\obj\Debug\net8.0\compressed\3jnf75eo3w-wjj702wnpi.gz
+D:\Paradaya\BlazorClientApp\obj\Debug\net8.0\BlazorClientApp.sourcelink.json
+D:\Paradaya\BlazorClientApp\obj\Debug\net8.0\compressed\9il72cx5ms-o9rrucnku4.gz
+D:\Paradaya\BlazorClientApp\obj\Debug\net8.0\compressed\nl2bl15u2a-36n2cjb3pi.gz
+D:\Paradaya\BlazorClientApp\obj\Debug\net8.0\compressed\3jnf75eo3w-wcxtwh4gq4.gz
